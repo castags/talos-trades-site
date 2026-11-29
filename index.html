@@ -96,6 +96,8 @@ p{margin:0}
 .note{font-family:var(--mono);font-size:.75rem;color:var(--muted)}
 
 /* features */
+.demo-video{width:100%;height:auto;display:block;border:1px solid var(--line);border-radius:6px;background:var(--plate)}
+.demo-note{color:var(--muted);font-size:.9rem}
 .section .wrap{padding-block:64px;display:flex;flex-direction:column;gap:32px}
 .section-head{display:flex;flex-direction:column;gap:10px;max-width:40em}
 .section-head p{color:var(--muted)}
@@ -216,6 +218,18 @@ footer a{color:var(--muted)}
           <p>Trade math is done by built-in calculators and table lookups. The AI explains the result. It doesn't do the arithmetic in its head.</p>
         </div>
       </div>
+    </div>
+  </section>
+
+  <section class="section" id="see-it" aria-labelledby="see-h">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="label">See it work</span>
+        <h2 id="see-h">Talos, running on our own hardware</h2>
+        <p>Left to right: the detector boxing parts on job photos it never trained on, how a question gets answered, the trade calculators, and the machines doing the work, live.</p>
+      </div>
+      <video class="demo-video" src="media/talos-demo.mp4" poster="media/talos-demo-poster.jpg" width="1280" height="640" autoplay muted loop playsinline preload="metadata" aria-label="Screen recording of the Talos demo page"></video>
+      <span class="demo-note">Screen recording, no audio. Detector boxes are real output on held-out test photos.</span>
     </div>
   </section>
 
