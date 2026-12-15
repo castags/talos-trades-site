@@ -18,6 +18,15 @@ main{max-width:680px;margin:0 auto}
 .label{font-family:"IBM Plex Mono",monospace;font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;color:var(--brass);margin:0 0 8px}
 h1{font-family:"Barlow Condensed","Arial Narrow",sans-serif;font-weight:800;text-transform:uppercase;font-size:clamp(2.2rem,7vw,3.2rem);line-height:1.02;margin:0 0 24px}
 h2{font-family:"Barlow Condensed","Arial Narrow",sans-serif;font-weight:700;text-transform:uppercase;font-size:1.5rem;margin:32px 0 8px}
+h3{font-family:"Barlow Condensed","Arial Narrow",sans-serif;font-weight:700;text-transform:uppercase;font-size:1.15rem;letter-spacing:.02em;margin:24px 0 6px}
+.table{overflow-x:auto;margin:12px 0}
+table{border-collapse:collapse;width:100%;font-size:.92rem}
+th,td{border-top:1px solid var(--line);padding:8px 10px 8px 0;text-align:left;vertical-align:top}
+th{font-family:"IBM Plex Mono",monospace;font-weight:400;font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;color:var(--brass)}
+td{color:var(--muted)}
+td:first-child{color:var(--ink)}
+strong{color:var(--ink);font-weight:500}
+code{font-family:"IBM Plex Mono",monospace;font-size:.88em}
 p,li{color:var(--muted)}
 a{color:var(--brass)}
 a:focus-visible{outline:2px solid var(--brass);outline-offset:3px}
@@ -28,10 +37,66 @@ footer{border-top:1px solid var(--line);margin-top:40px;padding-top:16px;font-si
 <main>
   <div class="label">Talos-Trades LLC</div>
   <h1>Privacy Policy</h1>
-  <p>Last updated November 24, 2026.</p>
+  <p>Last updated December 15, 2026.</p>
 
   <h2>Who we are</h2>
   <p>Talos-Trades LLC builds Talos, a field co-pilot for plumbing, hydronics, HVAC and electrical work. Contact: <a href="mailto:matt@talos-trades.com">matt@talos-trades.com</a>.</p>
+
+  <h2 id="app">The Talos-Trades app</h2>
+  <p>Talos-Trades is a work app for trade shops (plumbing, heating, electrical). A shop's owner gives each employee a pairing code. The app then connects to that shop's own Talos-Trades server. This section covers the Talos-Trades app for Android (package <code>com.talostrades.app</code>) and the Talos-Trades Shop desktop app. Talos-Trades LLC (“we”) provides the app and operates the servers for the shops that use it.</p>
+
+  <h3>Who the app is for</h3>
+  <p>The app is for employees of shops that are Talos-Trades customers. It can't be used without a pairing code from a shop. It is not for children and not for the general public.</p>
+
+  <h3>What the app collects</h3>
+  <p>The app collects only what the features you use need. Each item below is sent to your shop's Talos-Trades server.</p>
+  <div class="table">
+    <table>
+      <tr><th>Data</th><th>When</th><th>Why</th></tr>
+      <tr><td>Device name and a device token</td><td>At pairing</td><td>To identify the phone to your shop's server. The token is stored encrypted on the phone.</td></tr>
+      <tr><td>Your name and role, as entered by your shop</td><td>At pairing</td><td>To show your jobs and decide what you can see.</td></tr>
+      <tr><td>Messages you type or speak to the assistant</td><td>When you chat</td><td>To answer your question. Your shop can keep a chat log.</td></tr>
+      <tr><td>Voice audio</td><td>When you hold the microphone button, or after you say “Hey Talos” with hands-free turned on</td><td>To turn speech into text and answer by voice.</td></tr>
+      <tr><td>Photos and video</td><td>When you take or pick a photo, scan a rating plate or part, attach photos to a job, or start live video</td><td>To identify parts, read nameplates and keep job records.</td></tr>
+      <tr><td>Precise location</td><td>Only if your shop turns on GPS time tracking or route tracking, and you allow location</td><td>To clock you in and out at job sites, record job time and show the office where crews are. This can run in the background during your work day.</td></tr>
+      <tr><td>Job details you enter</td><td>When you fill in job notes, closeout forms, materials and hours</td><td>To keep the shop's job records.</td></tr>
+      <tr><td>Calendar events</td><td>Only if you allow calendar access</td><td>To add or read job appointments on your phone's calendar.</td></tr>
+      <tr><td>Vehicle data from a Bluetooth OBD-II scanner</td><td>Only if you connect a scanner</td><td>To show fault codes and readings for the vehicle.</td></tr>
+    </table>
+  </div>
+  <p>The app does not collect your contacts, your text messages, your browsing history or an advertising ID. It shows no ads.</p>
+
+  <h3>Background use</h3>
+  <p>Two features can run while the app is closed or the screen is off. Both show a notification the whole time they run, and both are off until turned on:</p>
+  <ul>
+    <li><strong>Hands-free “Hey Talos”</strong> keeps the microphone open to listen for the wake word. Listening for the wake word happens on the phone. Audio is sent to the server only after the wake word is heard.</li>
+    <li><strong>GPS time and route tracking</strong> records your location during work hours when your shop uses this feature.</li>
+  </ul>
+
+  <h3>Where your data goes</h3>
+  <ul>
+    <li><strong>Your shop's server.</strong> Data goes to the Talos-Trades server for your shop. Each shop's data is kept separate from every other shop's. The servers are computers owned and operated by Talos-Trades LLC in the United States.</li>
+    <li><strong>The connection.</strong> The app reaches the server only through a Tailscale private network, which encrypts everything in transit. The app refuses to send your device token when that private network is off.</li>
+    <li><strong>Your employer.</strong> Your shop's owner and office staff can see the job records, photos, hours, locations and chat history that their employees create in the app.</li>
+    <li><strong>Job addresses.</strong> Turning a job's street address into a spot on the map happens on Talos-Trades' own servers. Addresses are not sent to an outside map service.</li>
+    <li><strong>Web search, only if your shop turns it on.</strong> Some answers can use a web search. Before anything is searched, your shop's own assistant rewrites the question into a short technical search phrase and removes names, addresses and other personal details. If it can't do that, no search is made. Web search is off unless your shop turns it on.</li>
+    <li><strong>Google Gemini, only if your shop turns it on.</strong> If your shop turns this on, some questions and photos may be sent to Google's Gemini service to look up information or read a photo. It is off unless your shop turns it on.</li>
+    <li><strong>Tailscale.</strong> Tailscale Inc. carries the encrypted connection but cannot read its contents.</li>
+  </ul>
+  <p>These providers process the data only to provide the feature. We do not sell your data. We do not share it for advertising.</p>
+
+  <h3>How long data is kept</h3>
+  <p>Job records, photos and hours are business records of your shop and are kept as long as the shop keeps them. The same goes for chat history and any voice recordings: your shop decides how long they are kept, and can ask us to delete them sooner.</p>
+
+  <h3>Your choices</h3>
+  <ul>
+    <li>You can turn off location, microphone, camera, calendar or Bluetooth access in your phone's settings at any time. The features that need them stop working; the rest of the app keeps working.</li>
+    <li>You can unpair the device in the app. That removes the token from the phone.</li>
+    <li>To ask for a copy of your data, or to have it deleted, contact your shop or email <a href="mailto:matt@talos-trades.com">matt@talos-trades.com</a>. Some records may need to be kept by your shop for payroll, tax or legal reasons.</li>
+  </ul>
+
+  <h3>Security</h3>
+  <p>Each device has its own token, stored encrypted on the device. A shop or Talos-Trades can revoke a lost phone's token at any time. Data in transit is encrypted by the private network. Shop data on the servers is stored on an encrypted disk.</p>
 
   <h2>Talos Backup (Google sign-in)</h2>
   <p>"Talos Backup" is an internal tool. It signs in to the Google account of Talos-Trades LLC so the company can copy its own files to its own Google Drive. It is not offered to the public.</p>
@@ -45,6 +110,9 @@ footer{border-top:1px solid var(--line);margin-top:40px;padding-top:16px;font-si
 
   <h2>This website</h2>
   <p>talos-trades.com does not use sign-up forms, ads or tracking cookies. If you email us, we use your message only to reply to you.</p>
+
+  <h2>Changes</h2>
+  <p>If this policy changes, the new version will be posted on this page with a new date.</p>
 
   <h2>Questions or removal</h2>
   <p>Email <a href="mailto:matt@talos-trades.com">matt@talos-trades.com</a>. You can remove the app's access to a Google account at any time at <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>.</p>
