@@ -37,13 +37,13 @@ footer{border-top:1px solid var(--line);margin-top:40px;padding-top:16px;font-si
 <main>
   <div class="label">Talos-Trades LLC</div>
   <h1>Privacy Policy</h1>
-  <p>Last updated December 15, 2026.</p>
+  <p>Last updated December 22, 2026.</p>
 
   <h2>Who we are</h2>
   <p>Talos-Trades LLC builds Talos, a field co-pilot for plumbing, hydronics, HVAC and electrical work. Contact: <a href="mailto:matt@talos-trades.com">matt@talos-trades.com</a>.</p>
 
   <h2 id="app">The Talos-Trades app</h2>
-  <p>Talos-Trades is a work app for trade shops (plumbing, heating, electrical). A shop's owner gives each employee a pairing code. The app then connects to that shop's own Talos-Trades server. This section covers the Talos-Trades app for Android (package <code>com.talostrades.app</code>) and the Talos-Trades Shop desktop app. Talos-Trades LLC (“we”) provides the app and operates the servers for the shops that use it.</p>
+  <p>Talos-Trades is a work app for trade shops (plumbing, heating, electrical). A shop's owner gives each employee a pairing code. The app then connects to that shop's own Talos-Trades server. This section covers the Talos-Trades app for Android (package <code>com.talostrades.app</code>), the Talos app for iPhone (<code>com.talostrades.talos</code>, see <a href="#iphone">Talos for iPhone</a> below) and the Talos-Trades Shop desktop app. Talos-Trades LLC (“we”) provides the app and operates the servers for the shops that use it.</p>
 
   <h3>Who the app is for</h3>
   <p>The app is for employees of shops that are Talos-Trades customers. It can't be used without a pairing code from a shop. It is not for children and not for the general public.</p>
@@ -59,7 +59,7 @@ footer{border-top:1px solid var(--line);margin-top:40px;padding-top:16px;font-si
       <tr><td>Voice audio</td><td>When you hold the microphone button, or after you say “Hey Talos” with hands-free turned on</td><td>To turn speech into text and answer by voice.</td></tr>
       <tr><td>Photos and video</td><td>When you take or pick a photo, scan a rating plate or part, attach photos to a job, or start live video</td><td>To identify parts, read nameplates and keep job records.</td></tr>
       <tr><td>Photos and video from Meta AI glasses</td><td>Only if you connect Meta AI glasses and allow camera access in the Meta AI app, and only when you ask (for example “Hey Talos, what's this”, “teach”, or Go live)</td><td>To identify parts and read nameplates from what you're looking at, save teaching photos, or show the office a live view. Glasses photos go to your shop's server like phone photos. Live video goes only to the person you call, through Talos-Trades' own video server, and is not recorded.</td></tr>
-      <tr><td>Precise location</td><td>Only if your shop turns on GPS time tracking or route tracking, and you allow location</td><td>To clock you in and out at job sites, record job time and show the office where crews are. This can run in the background during your work day.</td></tr>
+      <tr><td>Precise location</td><td>If you allow location: when GPS time or route tracking is on, and with a photo that is sent later after no signal</td><td>To clock you in and out at job sites, record job time and show the office where crews are. This can run in the background during your work day.</td></tr>
       <tr><td>Job details you enter</td><td>When you fill in job notes, closeout forms, materials and hours</td><td>To keep the shop's job records.</td></tr>
       <tr><td>Calendar events</td><td>Only if you allow calendar access</td><td>To add or read job appointments on your phone's calendar.</td></tr>
       <tr><td>Vehicle data from a Bluetooth OBD-II scanner</td><td>Only if you connect a scanner</td><td>To show fault codes and readings for the vehicle.</td></tr>
@@ -70,8 +70,20 @@ footer{border-top:1px solid var(--line);margin-top:40px;padding-top:16px;font-si
   <h3>Background use</h3>
   <p>Two features can run while the app is closed or the screen is off. Both show a notification the whole time they run, and both are off until turned on:</p>
   <ul>
-    <li><strong>Hands-free “Hey Talos”</strong> keeps the microphone open to listen for the wake word. Listening for the wake word happens on the phone. Audio is sent to the server only after the wake word is heard.</li>
+    <li><strong>Hands-free “Hey Talos”</strong> listens for speech while it is turned on. It is off until you turn it on.
+      <ul>
+        <li><strong>On Android,</strong> listening for the wake word happens on the phone. Audio is sent to your shop's server only after the wake word is heard.</li>
+        <li><strong>On iPhone,</strong> the wake word is checked on your shop's Talos-Trades server, not on the phone. When the phone hears speech, it sends that short clip to the server, even if nobody said “Hey Talos”. Nothing is sent while it is quiet. Hands-free works only while the Trade chat is open, and it turns off when you leave the app.</li>
+        <li>Clips checked for the wake word are not saved on your shop's server.</li>
+      </ul>
+    </li>
     <li><strong>GPS time and route tracking</strong> records your location during work hours when your shop uses this feature.</li>
+  </ul>
+
+  <h3>Saved voice phrases and photos sent later</h3>
+  <ul>
+    <li><strong>“Teach Talos my voice”:</strong> if you choose this, the phrases you record are sent to your shop's server and saved there so Talos can recognize you. They are kept with no set time limit.</li>
+    <li><strong>Photos sent later:</strong> if a photo can't be sent because there is no signal, the app sends it when the signal is back, with the time it was taken. It also sends the phone's last location if it was less than 10 minutes old when the photo was taken and you have given the app location permission. This happens even when GPS tracking is off.</li>
   </ul>
 
   <h3>Where your data goes</h3>
@@ -87,13 +99,24 @@ footer{border-top:1px solid var(--line);margin-top:40px;padding-top:16px;font-si
   <p>These providers process the data only to provide the feature. We do not sell your data. We do not share it for advertising.</p>
 
   <h3>How long data is kept</h3>
-  <p>Job records, photos and hours are business records of your shop and are kept as long as the shop keeps them. The same goes for chat history and any voice recordings: your shop decides how long they are kept, and can ask us to delete them sooner.</p>
+  <p>Job records, photos and hours are business records of your shop and are kept as long as the shop keeps them. The same goes for chat history: your shop decides how long it is kept, and can ask us to delete it sooner. Phrases saved with “Teach Talos my voice” are kept with no set time limit.</p>
 
   <h3>Your choices</h3>
   <ul>
     <li>You can turn off location, microphone, camera, calendar or Bluetooth access in your phone's settings at any time. The features that need them stop working; the rest of the app keeps working.</li>
     <li>You can unpair the device in the app. That removes the token from the phone.</li>
-    <li>To ask for a copy of your data, or to have it deleted, contact your shop or email <a href="mailto:matt@talos-trades.com">matt@talos-trades.com</a>. Some records may need to be kept by your shop for payroll, tax or legal reasons.</li>
+    <li>To ask for a copy of your data, or to have it deleted, contact your shop or email <a href="mailto:matt@talos-trades.com">matt@talos-trades.com</a>. Deletion is not automatic: a person at Talos-Trades handles each request and deletes the files from your shop's server by hand. Some records may need to be kept by your shop for payroll, tax or legal reasons.</li>
+  </ul>
+
+  <h3 id="iphone">Talos for iPhone</h3>
+  <p>This policy also covers the Talos app for iPhone (<code>com.talostrades.talos</code>). It collects the same kinds of data as the Android app for the same reasons, with these differences:</p>
+  <ul>
+    <li><strong>Microphone:</strong> tap the mic once to talk and again to stop. The clip goes to your shop's server to be turned into text.</li>
+    <li><strong>Photos taken with no signal:</strong> as described above. If you pick a library photo that has its own time and place saved in it, those are sent instead.</li>
+    <li><strong>Room scans:</strong> if you measure a room, the room's shape and size are sent to your shop's server.</li>
+    <li><strong>Location:</strong> the GPS time clock runs only after you tap Start GPS and allow location. It can keep running with the phone locked, and it stops when you clock out.</li>
+    <li><strong>Demo:</strong> “Try the demo” runs inside the app. Nothing you type or photograph in the demo leaves the phone.</li>
+    <li><strong>Not used on iPhone:</strong> the app does not read your calendar or connect to vehicle scanners.</li>
   </ul>
 
   <h3>Security</h3>
